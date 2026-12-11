@@ -22,6 +22,7 @@
 
 - [What it is](#what-it-is)
 - [Highlights](#highlights)
+- [Features in detail](#features-in-detail)
 - [Install](#install)
 - [First run](#first-run)
 - [Keyboard shortcuts](#keyboard-shortcuts)
@@ -76,6 +77,99 @@ Everything — text recognition, background removal, enhancement — runs **on y
 **Make it yours:** dark, light or system theme, accent colour, hotkeys with conflict checks, formats, quality and save folders; the interface is in Ukrainian and English.
 
 All screenshots, recordings and text are stored **on your computer only**.
+
+## Features in detail
+
+### Capture
+
+| Mode | What it does |
+|---|---|
+| Area | Drag a rectangle. Remembers the last area; `Alt+Shift+R` repeats it. |
+| Window | Highlights the window under the cursor and captures it (needs KDE Wayland for the window list and thumbnails). |
+| Screen | Pick one screen or capture all screens. |
+| Long (scrolling) | Stitches frames into one tall image, either from frames you scroll yourself or by automatic scrolling. A stitching review lets you inspect frames and cut or restore strips. |
+| Free-form | Select any shape with a polyline. |
+
+- **Photo / video** is a separate switch in the panel; video offers area, window, screen, camera and screen with camera.
+- **Delay timer, magnifier with coordinates** and a **pre-warmed overlay** so the panel opens without waiting.
+- **Selection controls:** hold `Shift` for a square, `Alt` to draw from the centre; click the size badge to type an exact width and height or lock an aspect ratio; arrow keys nudge by one pixel (`Shift` resizes); a padlock freezes the area.
+- **Panel position:** eight anchor points chosen on a screen preview; the panel turns vertical on the left and right edges. It can hide while you work with the area, either fully or behind the nearest edge with a flag.
+- **Quick screenshot** (select, then straight to the clipboard), remembering the last tool and last area, and a silent mode.
+
+### Annotating on the selection
+
+Pen, marker, line, arrow, rectangle, circle, triangle, heart, text, blur, numbering, notes and a magic wand (cut out, delete, deselect; adjustable tolerance).
+Pen, marker and shapes have a width panel; closed shapes can be an outline or filled. Undo and redo, object selection and editing.
+Saved PNGs keep their annotation objects, so an old capture can be opened and edited again.
+Actions on the selection: save, save as, copy, pin above all windows, open in a tool, send to an AI service (ChatGPT, Gemini, Claude) and print.
+The behaviour of `Enter` is configurable.
+
+### Text recognition, redaction, QR codes
+
+- **Recognition on the selection:** each line appears over the original in place; select any fragment with the mouse and copy it, or copy everything. Ukrainian and English.
+- **Keyboard-layout fix** (`ghbdsn` becomes `привіт`) and **translation** with a source/target menu and automatic source detection.
+- **Redaction:** emails, phone numbers, cards, IBANs and keys are found in the background and masked with one click.
+- **QR codes** inside the selection get Open and Copy buttons.
+- **Search by photo** through Google Lens, Bing or TinEye, with its own history.
+- **Eyedropper** with a magnifier, a name for every shade, and a palette of dominant colours.
+
+### Editor
+
+A layered editor with locking, renaming and drag-to-reorder of layers, undo and redo, zoom, import from the clipboard and file, copy and save.
+It opens PNGs saved with editable annotations. PNG, JPG, WebP and PDF output.
+
+### Background tools
+
+Automatic AI background removal, a manual eraser and restore brush, a magic wand and **colour replacement** with a tolerance (click selects by colour, `Shift` adds, `Alt` subtracts),
+and a new background: transparent, solid colour or an image you can scale and position. Background-removal models (IS-Net, U²-Netp, BiRefNet) are downloaded on demand, checked by SHA-256 and can be deleted again.
+
+### Image enhancer
+
+Upscaling with a choice of algorithm plus an optional AI 4× upscale; exposure, contrast, gamma, saturation, hue, temperature, tint, sharpness, denoise and more, with a before/after view.
+
+### Mockup frames
+
+Window frames (browser, macOS, Windows, Linux, light and dark), device frames (phone, tablet, laptop), solid, gradient, auto-gradient or blurred-screenshot backgrounds,
+padding, corner radius, shadow, glow, 3D tilt and rotation, and aspect-ratio presets.
+
+### Compare images
+
+Per-pixel comparison of two images in three styles — highlight over a dimmed original, a heatmap by strength of change, or a mask — with a before/after shutter and an overlay.
+Changed areas are counted, framed and navigable one by one; sliders for the threshold and minimum area ignore font-smoothing noise; B can be fitted to A; copy or save the result.
+
+### Screenshot to table
+
+Local recognition in Ukrainian and English turns a screenshot into an editable table: draggable row and column lines (add, move or remove them, or restore the automatic ones),
+uncertain cells are underlined and highlighted on the original, and the table can be copied for Excel or exported to XLSX, CSV and TSV.
+An optional **Formulas** mode reads fractions, roots and powers; its model (about 179 MB) is downloaded once, on request. Images can be pasted from the clipboard.
+
+### Recording
+
+Screen, area, window, camera, and screen with camera (corner placement, size, mirroring, circle or rounded shape); microphone and system sound with mute;
+MP4, WebM and GIF; pause and resume into one file; a processing window while the file is saved.
+
+### Converter, audio and video
+
+- **Converter:** images (JPG, PNG, WebP, BMP, TIFF, ICO, TGA) and video (MP4, WebM, GIF, MOV, AVI, MKV) with resolution, trimming, speed, rotation and flipping, grayscale, volume, compression level and a watermark; drag the watermark right on the preview.
+- **Audio tools:** opens audio or video, waveform and playback; format, bitrate, stereo, volume, normalisation, speed and trimming.
+- **Video trimming** and an **AI studio** (Gemini, with your own API key).
+
+### Watermark
+
+A text or logo watermark applied on save, on copy, or both; single (drag it in a live preview), tiled or diagonal; opacity, size and colour.
+
+### Galleries and histories
+
+Photo and video galleries with live search by file name or recognised text, filters, sorting, notes, rename, copy image or path, open in folder, pin, multi-select and bulk delete, jump to a tool; paste images from the clipboard and drag files in.
+Recognition and photo-search histories are separate windows. Text indexing of the screenshots folder is on by default and can be switched off.
+
+### Step-by-step guides
+
+Collect screenshots, video and Markdown notes as ordered steps, edit side by side with a guide preview, and export to PDF, Markdown or ZIP.
+
+### Interface
+
+Tabbed windows (`Ctrl+Tab`, `Ctrl+Shift+Tab`, `Ctrl+W`), light, dark and system themes with an automatic repaint, custom accent and tool colours, panel opacity, window opacity, the optional "shards" background effect, a tray menu with an update badge, and a welcome window that explains the move from the Electron version.
 
 ## Install
 
