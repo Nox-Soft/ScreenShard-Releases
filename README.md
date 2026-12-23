@@ -152,7 +152,7 @@ MP4, WebM and GIF; pause and resume into one file; a processing window while the
 
 - **Converter:** images (JPG, PNG, WebP, BMP, TIFF, ICO, TGA) and video (MP4, WebM, GIF, MOV, AVI, MKV) with resolution, trimming, speed, rotation and flipping, grayscale, volume, compression level and a watermark; drag the watermark right on the preview.
 - **Audio tools:** opens audio or video, waveform and playback; format, bitrate, stereo, volume, normalisation, speed and trimming.
-- **Video trimming** and an **AI studio** (Gemini, with your own API key).
+- **Video trimming.**
 
 ### Watermark
 
@@ -302,7 +302,7 @@ Updates are found only while the app is running, so **ScreenShard starts with yo
   - **checking for and downloading updates** from GitHub, and once a day a newer phone app;
   - **image search** — the selected image really is sent to Google Lens, Bing or TinEye, only when you start a search;
   - **translation** of recognised text — the text is sent to Google Translate, only when you press Translate;
-  - **AI hand-off** (ChatGPT, Gemini, Claude) and the AI studio — only on your action; the AI studio uses your own Gemini key;
+  - **AI hand-off** (ChatGPT, Gemini, Claude) — only on your action;
   - **downloading background-removal models and formula models** at your request (HTTPS, checked against a SHA-256 hash), after which they work offline;
   - the **phone gallery**: it listens on your local network and serves content only to devices you approved on the computer; the optional remote tunnel sends that traffic through the tunnel service.
 
